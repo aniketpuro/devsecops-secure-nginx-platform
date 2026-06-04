@@ -48,7 +48,7 @@ jobs:
         run: echo "✅ No application tests configured yet - skipping"
 
       - name: Run Gitleaks
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
 
       # Note: FS scan runs on all PRs to catch vulnerable app dependencies (like requirements.txt)
       - name: Run Trivy filesystem scan
